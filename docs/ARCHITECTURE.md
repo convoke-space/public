@@ -303,7 +303,7 @@ test.
   inquiry chat (`SupportWidget`), mounted beside `SiteAnalytics` in both root
   layouts and the global 404.
 - Inbound links shared off-site are tagged by path, not UTM: our Vercel plan
-  cannot report UTM parameters, but it records the request path. `/li` (the
+  cannot report UTM parameters, but it records the request path. `/linkedin` (the
   LinkedIn profile link) is a rewrite to the gateway, so it serves the same
   page with canonical `/` and shows up as its own row under pages. Add another
   source the same way only when it is actually shared somewhere.
