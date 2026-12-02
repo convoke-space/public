@@ -2,6 +2,7 @@ import "./globals.css";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteAnalytics } from "@/components/site-analytics";
+import { SupportWidget } from "@/components/support-widget";
 import { LOCALES, DEFAULT_LOCALE, siteConfig } from "../../site.config";
 import { getDictionary } from "@/lib/i18n";
 import { localePath } from "@/lib/site";
@@ -65,6 +66,7 @@ export default function GlobalNotFound() {
           </div>
         </main>
         <SiteAnalytics />
+        <SupportWidget />
       </body>
     </html>
   );
