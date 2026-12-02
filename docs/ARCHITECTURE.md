@@ -302,6 +302,11 @@ test.
   unrelated trackers or third-party embeds. The one approved embed is the quiry
   inquiry chat (`SupportWidget`), mounted beside `SiteAnalytics` in both root
   layouts and the global 404.
+- Inbound links shared off-site are tagged by path, not UTM: our Vercel plan
+  cannot report UTM parameters, but it records the request path. `/linkedin` (the
+  LinkedIn profile link) is a rewrite to the gateway, so it serves the same
+  page with canonical `/` and shows up as its own row under pages. Add another
+  source the same way only when it is actually shared somewhere.
 - No runtime data source, so no availability risk beyond the CDN.
 - No syntax highlighting: a large dependency for a small benefit today.
 - No `dangerouslySetInnerHTML` except in `JsonLd`, where the payload is built
