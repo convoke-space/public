@@ -11,6 +11,13 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/**": ["./content/**/*"],
   },
+  // A tagged entrance for links shared off-site. Vercel Web Analytics on our
+  // plan cannot read UTM parameters, but it does record the request path, so
+  // `/li` serves the gateway unchanged and its page views say they came from
+  // LinkedIn. The gateway's canonical stays `/`. See docs/ARCHITECTURE.md.
+  async rewrites() {
+    return [{ source: "/li", destination: "/" }];
+  },
   experimental: {
     // Serves src/app/global-not-found.tsx for every unmatched route. Next uses
     // that file as the layout, so the 404 is one complete server-rendered

@@ -75,6 +75,7 @@ async function run() {
   // Real pages must be unaffected.
   for (const path of [
     "/",
+    "/li", // LinkedIn entrance: the gateway under a tagged path (next.config.ts)
     "/ko",
     "/en",
     "/ko/about",
