@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { SiteAnalytics } from "@/components/site-analytics";
+import { SupportWidget } from "@/components/support-widget";
 import "../globals.css";
 import { DEFAULT_LOCALE, siteConfig } from "../../../site.config";
 import { getDictionary } from "@/lib/i18n";
@@ -60,6 +61,7 @@ export default function GatewayLayout({
       <body className="flex min-h-dvh flex-col antialiased">
         {children}
         <SiteAnalytics />
+        <SupportWidget />
       </body>
     </html>
   );

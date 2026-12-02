@@ -299,7 +299,9 @@ test.
 
 - No i18n framework, no browser-language redirect, no locale cookie.
 - Vercel Web Analytics is the only approved traffic analytics integration; no
-  unrelated trackers or third-party embeds.
+  unrelated trackers or third-party embeds. The one approved embed is the quiry
+  inquiry chat (`SupportWidget`), mounted beside `SiteAnalytics` in both root
+  layouts and the global 404.
 - No runtime data source, so no availability risk beyond the CDN.
 - No syntax highlighting: a large dependency for a small benefit today.
 - No `dangerouslySetInnerHTML` except in `JsonLd`, where the payload is built

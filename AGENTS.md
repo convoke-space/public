@@ -214,6 +214,9 @@ content on disk, deployed on Vercel.
 - No web fonts, third-party embeds, or unrelated third-party scripts. Vercel
   Web Analytics via `@vercel/analytics` is the sole approved traffic analytics
   integration; adding any other tracker requires an explicit product decision.
+  The quiry inquiry chat (`src/components/support-widget.tsx`, script from
+  `quiry.me`) is the one approved embed, by the operator's decision; it is not
+  an analytics integration.
 
 Code, comments and repository documentation are written in English, for
 technical consistency. Reader-facing copy is bilingual.
